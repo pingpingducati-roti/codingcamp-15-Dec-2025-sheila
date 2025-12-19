@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Profile | Software Engineer Project</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo-box">by<b>me</b>
+        </div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#profile">Our Profile</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#message-us" class="nav-btn">Message Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 id="welcome-speech">Hi <span id="display-name">Guest</span>, Welcome!</h1>
+                <p>This is my first software engineering mini-project.</p>
+            </div>
+            <div class="banner-box">
+                <img src="https://i.pinimg.com/1200x/e8/aa/a8/e8aaa897bdae04006db0f1ed9dd5ea9a.jpg" alt="computer & study table set">
+            </div>
+        </section>
+
+        <section id="profile" class="section">
+            <div class="section-title">
+                <h2>Our Profile</h2>
+                <div class="underline"></div>
+            </div>
+            
+            <div class="profile-grid">
+                <div class="card">
+                    <h3>About Us</h3>
+                    <p>Building digital excellence through clean code and modern design principles.</p>
+                </div>
+                <div class="card">
+                    <h3>Vision</h3>
+                    <p>To lead the digital transformation with innovative and sustainable software solutions.</p>
+                </div>
+                <div class="card">
+                    <h3>Mission</h3>
+                    <p>Offer high-quality, responsive web experiences that solve real-world problems.</p>
+                </div>
+            </div>
+
+            <h3 class="hq-label">Our Team</h3>
+            <div class="hq-container">
+                <div class="hq-item"><div class="circle"></div><p>Person A</p></div>
+                <div class="hq-item"><div class="circle"></div><p>Person B</p></div>
+                <div class="hq-item"><div class="circle"></div><p>Person C</p></div>
+            </div>
+        </section>
+
+        <section id="message-us" class="section gray-bg">
+            <div class="section-title">
+                <h2>Message Us</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="contact-container">
+                <form id="contactForm" class="cool-form">
+                    <div class="input-group">
+                        <label>Full Name</label>
+                        <input type="text" id="input-name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Birth Date</label>
+                        <input type="date" id="input-birth" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Gender</label>
+                        <div class="radio-wrap">
+                            <label><input type="radio" name="gender" value="Laki-Laki" > Male</label>
+                            <label><input type="radio" name="gender" value="Perempuan"> Female</label>
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label>Message</label>
+                        <textarea id="input-message" rows="4" placeholder="How can we help?" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+
+                <div class="output-display" id="outputBox">
+                    <h3>Submission Summary</h3>
+                    <hr>
+                    <p><strong>Submitted at:</strong> <span id="res-time">-</span></p>
+                    <p><strong>Name:</strong> <span id="res-name">-</span></p>
+                    <p><strong>Birth Date:</strong> <span id="res-birth">-</span></p>
+                    <p><strong>Gender:</strong> <span id="res-gender">-</span></p>
+                    <p><strong>Message:</strong> <span id="res-message">-</span></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created by <strong>RevoU Software Engineering</strong></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
